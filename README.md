@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=200&section=header&text=Hazem%20Abdelazez&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Full-Stack+Software+Developer+(MERN+%2B+TypeScript);2x+AWS+Certified+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform;Real-Time+Socket.IO+%E2%80%A2+Redis+%E2%80%A2+MCP+Integrations;Scalable+REST+APIs+%26+Cloud-Ready+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+(MERN+%2B+TypeScript);2x+AWS+Certified+%E2%80%A2+Docker+%E2%80%A2+K8s+%E2%80%A2+Terraform;Real-Time+Socket.IO+%E2%80%A2+Redis+%E2%80%A2+MCP+Server;Scalable+REST+APIs+%26+Cloud-Ready+Systems" alt="Typing SVG" />
   </a>
 
   <p align="center">
